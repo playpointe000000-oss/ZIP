@@ -1,0 +1,8 @@
+release.jks
+signing.properties
+local.properties
+.gradle/
+build/
+app/build/
+*.iml
+.idea/
