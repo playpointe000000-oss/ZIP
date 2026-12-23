@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">CVIX VIP</string>
+    <string name="aim_desc">CVIX aim assist — touch injection only.</string>
+    <string name="home_sub">OB56 • read-only engine</string>
+    <string name="home_enter">الدخول بالكود</string>
+    <string name="home_continue">متابعة</string>
+    <string name="home_perms">الصلاحيات</string>
+    <string name="home_about">حول</string>
+    <string name="login_title">التحقق من الكود</string>
+    <string name="login_hint">CVIX1.xxxxx.xxxxx</string>
+    <string name="login_go">تحقق وتفعيل</string>
+    <string name="login_back">رجوع</string>
+    <string name="dash_title">لوحة الخواص</string>
+    <string name="dash_esp">ESP</string>
+    <string name="dash_aim">Aim assist</string>
+    <string name="dash_box">صناديق</string>
+    <string name="dash_line">خطوط</string>
+    <string name="dash_name">أسماء</string>
+    <string name="dash_dist">مسافة</string>
+    <string name="dash_hp">صحة</string>
+    <string name="dash_attach">ربط اللعبة</string>
+    <string name="dash_start">تشغيل المنيو</string>
+    <string name="dash_stop">إيقاف</string>
+    <string name="hwid_label">HWID</string>
+    <string name="copy">نسخ</string>
+</resources>
