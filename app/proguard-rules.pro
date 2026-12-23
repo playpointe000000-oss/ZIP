@@ -1,0 +1,11 @@
+-keep class tn.cvix.menu.HomeActivity { *; }
+-keep class tn.cvix.menu.LoginActivity { *; }
+-keep class tn.cvix.menu.DashboardActivity { *; }
+-keep class tn.cvix.menu.OverlayService { *; }
+-keep class tn.cvix.menu.AimbotService { *; }
+-keep class tn.cvix.menu.Native { *; }
+-keepclasseswithmembernames class * { native <methods>; }
+-repackageclasses "a"
+-allowaccessmodification
+-overloadaggressively
+-dontwarn org.jetbrains.annotations.**
