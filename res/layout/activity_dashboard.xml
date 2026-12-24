@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="24dp" android:paddingRight="24dp"
+        android:paddingTop="56dp" android:paddingBottom="28dp">
+
+        <TextView style="@style/H1"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="24sp" android:text="@string/dash_title" />
+
+        <TextView android:id="@+id/plan" style="@style/Muted"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textColor="@color/accentDim" />
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="8dp"
+            android:layout_marginTop="12dp" android:background="@drawable/bg_pill"
+            android:orientation="horizontal">
+
+            <View android:id="@+id/pill"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="0.5" android:background="@drawable/bg_pill_fill" />
+
+            <View android:id="@+id/pillRest"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="0.5" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/countdown"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:textColor="@color/muted"
+            android:textSize="12sp" />
+
+        <LinearLayout style="@style/Card"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Switch android:id="@+id/swEsp"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/dash_esp" android:textColor="@color/accent"
+                android:textSize="16sp" android:textStyle="bold"
+                android:thumbTint="@color/accent" android:trackTint="@color/stroke" />
+
+            <Switch android:id="@+id/swBox" style="@style/Row"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/dash_box" />
+            <Switch android:id="@+id/swLine" style="@style/Row"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/dash_line" />
+            <Switch android:id="@+id/swName" style="@style/Row"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/dash_name" />
+            <Switch android:id="@+id/swDist" style="@style/Row"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/dash_dist" />
+            <Switch android:id="@+id/swHp" style="@style/Row"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/dash_hp" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Card"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Switch android:id="@+id/swAim"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/dash_aim" android:textColor="@color/accent"
+                android:textSize="16sp" android:textStyle="bold"
+                android:thumbTint="@color/accent" android:trackTint="@color/stroke" />
+
+            <TextView style="@style/Muted"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:gravity="start"
+                android:text="حقن لمس — بلا تعديل ذاكرة" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/diag"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:textColor="@color/muted"
+            android:textSize="11sp" />
+
+        <Button android:id="@+id/attach" style="@style/Btn"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="@string/dash_attach" />
+
+        <Button android:id="@+id/start" style="@style/BtnPrimary"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="@string/dash_start" />
+
+        <Button android:id="@+id/stop" style="@style/Btn"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="@string/dash_stop" />
+    </LinearLayout>
+</ScrollView>
