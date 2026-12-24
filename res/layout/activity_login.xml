@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="28dp" android:paddingRight="28dp"
+        android:paddingTop="72dp" android:paddingBottom="28dp">
+
+        <TextView style="@style/H1"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="26sp" android:text="@string/login_title" />
+
+        <TextView style="@style/Muted"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="الكود موقّع رقمياً ويُتحقق منه محلياً" />
+
+        <LinearLayout style="@style/Card"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+
+                <TextView style="@style/SectionTitle"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/hwid_label" />
+
+                <TextView android:id="@+id/hwid"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:textColor="@color/accentDim"
+                    android:textSize="12sp" android:textIsSelectable="true" />
+            </LinearLayout>
+
+            <Button android:id="@+id/copy" style="@style/Btn"
+                android:layout_width="wrap_content" android:layout_height="42dp"
+                android:layout_marginTop="0dp" android:paddingLeft="18dp"
+                android:paddingRight="18dp" android:text="@string/copy" />
+        </LinearLayout>
+
+        <EditText android:id="@+id/code"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="16dp" android:background="@drawable/bg_input"
+            android:hint="@string/login_hint" android:inputType="textNoSuggestions"
+            android:paddingLeft="16dp" android:paddingRight="16dp"
+            android:singleLine="true" android:textColor="@color/accentDim"
+            android:textColorHint="@color/muted" android:textSize="13sp"
+            android:importantForAutofill="no" />
+
+        <TextView android:id="@+id/status"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:textColor="@color/bad"
+            android:textSize="13sp" />
+
+        <Button android:id="@+id/go" style="@style/BtnPrimary"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:layout_marginTop="18dp" android:text="@string/login_go" />
+
+        <Button android:id="@+id/back" style="@style/Btn"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="@string/login_back" />
+    </LinearLayout>
+</ScrollView>
